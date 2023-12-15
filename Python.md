@@ -1,5 +1,3 @@
-# Python
-
 ### Contains
 
 - [Variable Name](#variable-name)
