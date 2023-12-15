@@ -1,5 +1,3 @@
-# Commit Message
-
 ### Contents
 
 - [Commit Message Format](#commit-message-format)
