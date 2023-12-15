@@ -1,4 +1,4 @@
-### Contains
+### Contents
 
 - [Variable Name](#variable-name)
 - [Object Name](#object-name)
