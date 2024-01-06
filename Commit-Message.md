@@ -76,10 +76,11 @@ The `<type>` and `<summary>` fields are mandatory, the `(<scope>)` field is opti
 > - security: changes related to project privacy/security (credentials, etc)
 > - ops: operations changes (deployment, backup, recovery, infrastructure, etc)
 
-Summary :
+Note:
 - Uses imperative, present tense ("add" instead of "adds" or "added").
 - No dot(.) at end.
 - No capitalize first letter.
+- Use "not" instead of "dont" or "doesnt".
 
 #### Commit Message Body
 
@@ -107,6 +108,7 @@ BREAKING CHANGE: <breaking change summary>
 Issue #<issue number>
 ```
 
+Note:
 - Uses `` for `code reference`.
 - Uses [] for link reference, e.g.
 
