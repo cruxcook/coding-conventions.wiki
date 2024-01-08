@@ -81,6 +81,7 @@ Note:
 - No dot(.) at end.
 - No capitalize first letter.
 - Use "not" instead of "dont" or "doesnt".
+- Use "resolve", "address", "correct" or equivalent verbs when writing a `fix` title message.
 
 #### Commit Message Body
 
